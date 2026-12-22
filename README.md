@@ -58,4 +58,4 @@
 
 </details>
 
-![Profile Views](https://komarev.com/ghpvc/?username=BhavikSapat&color=blueviolet&style=for-the-badge)
+![Profile Views](https://komarev.com/ghpvc/?username=bhaviksapat&color=blueviolet&style=for-the-badge)
