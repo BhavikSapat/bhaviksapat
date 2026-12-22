@@ -1,8 +1,15 @@
 ![toon1](https://media.licdn.com/dms/image/v2/D4D12AQFqLq77YAos7g/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1713144519479?e=2147483647&v=beta&t=uQu0xSmHB5BwjLGiVzsosy3lOmOYVlm0Td9pfNh1GWA)
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=BhavikSapat&label=Profile%20views&color=0e75b6&style=flat" alt="Bhavik Sapat" />
+  <a href="https://bhaviksapat.netlify.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-BhavikSapat-blue?style=flat-square&logo=linkedin" alt="Portfolio"/>
+  </a>
+</p>
+
 <div align="center">
 
-**Building ideas into digital experiences.**
+**Relatively Curious**
 
 </div>
 
